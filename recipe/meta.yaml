@@ -3,7 +3,7 @@
 
 package:
   name: r-plnmodels
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 94e65e6186b83c9e21ced45972dea26eebf9ae31a5b12a0fdc91dd45c9e074bb
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
